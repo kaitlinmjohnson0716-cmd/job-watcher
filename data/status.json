@@ -1,80 +1,80 @@
 {
-  "run_time": "2026-12-03T07:11:05Z",
+  "run_time": "2026-12-03T19:30:53Z",
   "first_run_date": "2026-11-03",
   "days_with_success": 31,
-  "open": 4797,
-  "new_today": 80,
-  "removed_today": 73,
+  "open": 4829,
+  "new_today": 154,
+  "removed_today": 126,
   "sources": [
     {
       "name": "Airbnb",
       "ok": true,
-      "count": 189
+      "count": 190
     },
     {
       "name": "Pinterest",
       "ok": true,
-      "count": 152
+      "count": 151
     },
     {
       "name": "Reddit",
       "ok": true,
-      "count": 157
+      "count": 160
     },
     {
       "name": "Instacart",
       "ok": true,
-      "count": 95
+      "count": 99
     },
     {
       "name": "Duolingo",
       "ok": true,
-      "count": 55
+      "count": 56
     },
     {
       "name": "Lyft",
       "ok": true,
-      "count": 142
+      "count": 140
     },
     {
       "name": "Braze",
       "ok": true,
-      "count": 373
+      "count": 376
     },
     {
       "name": "Sprout Social",
       "ok": true,
-      "count": 26
+      "count": 27
     },
     {
       "name": "Squarespace",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
       "name": "Peloton",
       "ok": true,
-      "count": 44
+      "count": 48
     },
     {
       "name": "Twilio",
       "ok": true,
-      "count": 109
+      "count": 110
     },
     {
       "name": "Datadog",
       "ok": true,
-      "count": 387
+      "count": 388
     },
     {
       "name": "Asana",
       "ok": true,
-      "count": 104
+      "count": 107
     },
     {
       "name": "Figma",
       "ok": true,
-      "count": 136
+      "count": 134
     },
     {
       "name": "Discord",
@@ -84,12 +84,12 @@
     {
       "name": "Stripe",
       "ok": true,
-      "count": 760
+      "count": 759
     },
     {
       "name": "Spotify",
       "ok": true,
-      "count": 103
+      "count": 106
     },
     {
       "name": "Palantir",
@@ -99,22 +99,22 @@
     {
       "name": "Notion",
       "ok": true,
-      "count": 178
+      "count": 177
     },
     {
       "name": "Ramp",
       "ok": true,
-      "count": 175
+      "count": 173
     },
     {
       "name": "OpenAI",
       "ok": true,
-      "count": 873
+      "count": 885
     },
     {
       "name": "Snowflake",
       "ok": true,
-      "count": 386
+      "count": 389
     }
   ]
 }
