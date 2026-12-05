@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-05T00:55:51Z",
+  "run_time": "2026-12-05T15:34:44Z",
   "first_run_date": "2026-11-03",
   "days_with_success": 33,
-  "open": 4874,
-  "new_today": 90,
-  "removed_today": 78,
+  "open": 4876,
+  "new_today": 93,
+  "removed_today": 81,
   "sources": [
     {
       "name": "Airbnb",
@@ -19,7 +19,7 @@
     {
       "name": "Reddit",
       "ok": true,
-      "count": 170
+      "count": 171
     },
     {
       "name": "Instacart",
@@ -109,7 +109,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "count": 883
+      "count": 884
     },
     {
       "name": "Snowflake",
