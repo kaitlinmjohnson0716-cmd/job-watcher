@@ -1,9 +1,9 @@
 {
-  "run_time": "2026-12-06T00:00:12Z",
+  "run_time": "2026-12-06T15:37:12Z",
   "first_run_date": "2026-11-03",
   "days_with_success": 34,
-  "open": 4875,
-  "new_today": 1,
+  "open": 4876,
+  "new_today": 2,
   "removed_today": 2,
   "sources": [
     {
@@ -114,7 +114,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "count": 398
+      "count": 399
     }
   ]
 }
