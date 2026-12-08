@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-07T00:11:55Z",
+  "run_time": "2026-12-08T06:05:41Z",
   "first_run_date": "2026-11-03",
-  "days_with_success": 35,
-  "open": 4875,
-  "new_today": 0,
-  "removed_today": 2,
+  "days_with_success": 36,
+  "open": 4856,
+  "new_today": 82,
+  "removed_today": 114,
   "sources": [
     {
       "name": "Airbnb",
@@ -14,12 +14,12 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "count": 145
+      "count": 142
     },
     {
       "name": "Reddit",
       "ok": true,
-      "count": 171
+      "count": 175
     },
     {
       "name": "Instacart",
@@ -29,17 +29,17 @@
     {
       "name": "Duolingo",
       "ok": true,
-      "count": 58
+      "count": 62
     },
     {
       "name": "Lyft",
       "ok": true,
-      "count": 147
+      "count": 146
     },
     {
       "name": "Braze",
       "ok": true,
-      "count": 388
+      "count": 375
     },
     {
       "name": "Sprout Social",
@@ -54,17 +54,17 @@
     {
       "name": "Peloton",
       "ok": true,
-      "count": 46
+      "count": 45
     },
     {
       "name": "Twilio",
       "ok": true,
-      "count": 103
+      "count": 105
     },
     {
       "name": "Datadog",
       "ok": true,
-      "count": 392
+      "count": 390
     },
     {
       "name": "Asana",
@@ -74,22 +74,22 @@
     {
       "name": "Figma",
       "ok": true,
-      "count": 132
+      "count": 137
     },
     {
       "name": "Discord",
       "ok": true,
-      "count": 32
+      "count": 31
     },
     {
       "name": "Stripe",
       "ok": true,
-      "count": 750
+      "count": 742
     },
     {
       "name": "Spotify",
       "ok": true,
-      "count": 110
+      "count": 108
     },
     {
       "name": "Palantir",
@@ -99,7 +99,7 @@
     {
       "name": "Notion",
       "ok": true,
-      "count": 177
+      "count": 173
     },
     {
       "name": "Ramp",
@@ -109,7 +109,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "count": 884
+      "count": 885
     },
     {
       "name": "Snowflake",
