@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-11T09:13:31Z",
+  "run_time": "2026-12-11T23:24:23Z",
   "first_run_date": "2026-11-03",
   "days_with_success": 39,
-  "open": 4784,
-  "new_today": 31,
-  "removed_today": 18,
+  "open": 4824,
+  "new_today": 107,
+  "removed_today": 67,
   "sources": [
     {
       "name": "Airbnb",
@@ -14,37 +14,37 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "count": 131
+      "count": 130
     },
     {
       "name": "Reddit",
       "ok": true,
-      "count": 176
+      "count": 183
     },
     {
       "name": "Instacart",
       "ok": true,
-      "count": 111
+      "count": 109
     },
     {
       "name": "Duolingo",
       "ok": true,
-      "count": 64
+      "count": 62
     },
     {
       "name": "Lyft",
       "ok": true,
-      "count": 144
+      "count": 145
     },
     {
       "name": "Braze",
       "ok": true,
-      "count": 386
+      "count": 398
     },
     {
       "name": "Sprout Social",
       "ok": true,
-      "count": 27
+      "count": 26
     },
     {
       "name": "Squarespace",
@@ -54,37 +54,37 @@
     {
       "name": "Peloton",
       "ok": true,
-      "count": 53
+      "count": 50
     },
     {
       "name": "Twilio",
       "ok": true,
-      "count": 110
+      "count": 109
     },
     {
       "name": "Datadog",
       "ok": true,
-      "count": 385
+      "count": 405
     },
     {
       "name": "Asana",
       "ok": true,
-      "count": 113
+      "count": 116
     },
     {
       "name": "Figma",
       "ok": true,
-      "count": 150
+      "count": 147
     },
     {
       "name": "Discord",
       "ok": true,
-      "count": 31
+      "count": 28
     },
     {
       "name": "Stripe",
       "ok": true,
-      "count": 726
+      "count": 731
     },
     {
       "name": "Spotify",
@@ -109,12 +109,12 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "count": 901
+      "count": 907
     },
     {
       "name": "Snowflake",
       "ok": true,
-      "count": 408
+      "count": 410
     }
   ]
 }
