@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-12T09:30:26Z",
+  "run_time": "2026-12-12T22:06:34Z",
   "first_run_date": "2026-11-03",
   "days_with_success": 40,
-  "open": 4828,
-  "new_today": 7,
-  "removed_today": 3,
+  "open": 4827,
+  "new_today": 10,
+  "removed_today": 8,
   "sources": [
     {
       "name": "Airbnb",
@@ -14,7 +14,7 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "count": 131
+      "count": 130
     },
     {
       "name": "Reddit",
@@ -59,7 +59,7 @@
     {
       "name": "Twilio",
       "ok": true,
-      "count": 109
+      "count": 111
     },
     {
       "name": "Datadog",
@@ -84,7 +84,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "count": 734
+      "count": 732
     },
     {
       "name": "Spotify",
