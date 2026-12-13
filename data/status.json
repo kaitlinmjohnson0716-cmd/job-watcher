@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-12T22:06:34Z",
+  "run_time": "2026-12-13T07:32:54Z",
   "first_run_date": "2026-11-03",
-  "days_with_success": 40,
-  "open": 4827,
-  "new_today": 10,
-  "removed_today": 8,
+  "days_with_success": 41,
+  "open": 4826,
+  "new_today": 0,
+  "removed_today": 1,
   "sources": [
     {
       "name": "Airbnb",
@@ -109,7 +109,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "count": 905
+      "count": 904
     },
     {
       "name": "Snowflake",
