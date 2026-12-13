@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-13T07:32:54Z",
+  "run_time": "2026-12-13T21:28:39Z",
   "first_run_date": "2026-11-03",
   "days_with_success": 41,
-  "open": 4826,
+  "open": 4824,
   "new_today": 0,
-  "removed_today": 1,
+  "removed_today": 3,
   "sources": [
     {
       "name": "Airbnb",
@@ -84,7 +84,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "count": 732
+      "count": 730
     },
     {
       "name": "Spotify",

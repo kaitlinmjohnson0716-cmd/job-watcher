@@ -408,7 +408,7 @@ asana:8131896,asana,8131896,Asana,Data Engineer,Warsaw,,2026-08-17,https://www.a
 asana:8137748,asana,8137748,Asana,"Benefits Manager, NAMER",San Francisco,,2026-08-31,https://www.asana.com/jobs/apply/8137748?gh_jid=8137748,false,true,2026-11-03,2026-12-13,open,
 asana:8137817,asana,8137817,Asana,Senior Product Security Engineer,"Vancouver, BC",,2026-10-09,https://www.asana.com/jobs/apply/8137817?gh_jid=8137817,false,true,2026-11-03,2026-12-13,open,
 asana:8140029,asana,8140029,Asana,"Software Engineer, Development Infrastructure",Reykjavík,,2026-08-18,https://www.asana.com/jobs/apply/8140029?gh_jid=8140029,false,true,2026-11-03,2026-12-13,open,
-asana:8154796,asana,8154796,Asana,"Senior Director, Emerging Products",San Francisco,,2026-10-28,https://www.asana.com/jobs/apply/8154796?gh_jid=8154796,false,true,2026-11-03,2026-12-13,open,
+asana:8154796,asana,8154796,Asana,"Senior Director of Design, Emerging Products",San Francisco,,2026-10-28,https://www.asana.com/jobs/apply/8154796?gh_jid=8154796,false,true,2026-11-03,2026-12-13,open,
 asana:8163416,asana,8163416,Asana,"Corporate Account Executive, DACH",Munich,,2026-09-01,https://www.asana.com/jobs/apply/8163416?gh_jid=8163416,false,true,2026-11-03,2026-12-13,open,
 asana:8165185,asana,8165185,Asana,"Strategic Enterprise Account Executive, Amazon",New York City,,2026-08-28,https://www.asana.com/jobs/apply/8165185?gh_jid=8165185,false,true,2026-11-03,2026-11-11,removed,2026-11-12
 asana:8177854,asana,8177854,Asana,Analytical Engineering Manager,"Vancouver, BC",,2026-09-17,https://www.asana.com/jobs/apply/8177854?gh_jid=8177854,false,true,2026-11-03,2026-12-13,open,
@@ -6444,7 +6444,7 @@ stripe:8203201,stripe,8203201,Stripe,"Sales Manager, Billing","Dublin, London OR
 stripe:8203216,stripe,8203216,Stripe,"Editorial Director, Brand & Creative Partnerships","US: SF, NYC, Seattle and Remote",,2026-09-22,https://stripe.com/jobs/search?gh_jid=8203216,false,true,2026-11-03,2026-12-13,open,
 stripe:8203220,stripe,8203220,Stripe,Transaction Fraud Architect,"SF-HQ, Chicago, New York, US-Remote",,2026-10-06,https://stripe.com/jobs/search?gh_jid=8203220,false,true,2026-11-03,2026-12-13,open,
 stripe:8203649,stripe,8203649,Stripe,Account Executive Product - Issuing & Treasury,London,,2026-09-21,https://stripe.com/jobs/search?gh_jid=8203649,false,false,2026-11-20,2026-12-13,open,
-stripe:8203653,stripe,8203653,Stripe,Technical Operations Program Manager,Bengaluru,,2026-09-18,https://stripe.com/jobs/search?gh_jid=8203653,false,false,2026-11-23,2026-12-13,open,
+stripe:8203653,stripe,8203653,Stripe,Technical Operations Program Manager,Bengaluru,,2026-09-18,https://stripe.com/jobs/search?gh_jid=8203653,false,false,2026-11-23,2026-12-12,removed,2026-12-13
 stripe:8203966,stripe,8203966,Stripe,Integration Engineer,"Mexico City, MX",,2026-10-08,https://stripe.com/jobs/search?gh_jid=8203966,false,true,2026-11-03,2026-12-13,open,
 stripe:8203969,stripe,8203969,Stripe,Implementation Consultant,"Mexico City, MX",,2026-10-08,https://stripe.com/jobs/search?gh_jid=8203969,false,true,2026-11-03,2026-12-01,removed,2026-12-02
 stripe:8203973,stripe,8203973,Stripe,"Integration Engineer, Professional Services",United States,,2026-09-23,https://stripe.com/jobs/search?gh_jid=8203973,false,true,2026-11-03,2026-12-13,open,
@@ -6678,7 +6678,7 @@ stripe:8283782,stripe,8283782,Stripe,"Creative Engineer, Stripe Creative Lab","N
 stripe:8283786,stripe,8283786,Stripe,Marketing Operations Program Manager,US Remote,,2026-10-30,https://stripe.com/jobs/search?gh_jid=8283786,false,true,2026-11-03,2026-12-13,open,
 stripe:8284589,stripe,8284589,Stripe,"Regional Field Marketing Manager, EMEA Platforms",London,,2026-11-05,https://stripe.com/jobs/search?gh_jid=8284589,false,false,2026-11-05,2026-12-13,open,
 stripe:8284962,stripe,8284962,Stripe,Account Executive - Enterprise (Grower) - French Speaking,Paris,,2026-10-23,https://stripe.com/jobs/search?gh_jid=8284962,false,true,2026-11-03,2026-12-13,open,
-stripe:8284965,stripe,8284965,Stripe,Account Executive - Platforms (LFC) - Spanish Speaking,"Madrid, Barcelona",,2026-10-23,https://stripe.com/jobs/search?gh_jid=8284965,false,true,2026-11-03,2026-12-13,open,
+stripe:8284965,stripe,8284965,Stripe,Account Executive - Platforms (LFC) - Spanish Speaking,"Madrid, Barcelona",,2026-10-23,https://stripe.com/jobs/search?gh_jid=8284965,false,true,2026-11-03,2026-12-12,removed,2026-12-13
 stripe:8284968,stripe,8284968,Stripe,Enterprise Account Executive (Grower) - German Speaking,Germany,,2026-10-22,https://stripe.com/jobs/search?gh_jid=8284968,false,true,2026-11-03,2026-12-13,open,
 stripe:8284970,stripe,8284970,Stripe,Account Executive - Enterprise (Hunter) - Belgium,Belgium,,2026-10-22,https://stripe.com/jobs/search?gh_jid=8284970,false,true,2026-11-03,2026-12-07,removed,2026-12-08
 stripe:8284974,stripe,8284974,Stripe,Account Executive - Nordics (Hunter),Sweden (Remote),,2026-10-21,https://stripe.com/jobs/search?gh_jid=8284974,false,true,2026-11-03,2026-12-13,open,
