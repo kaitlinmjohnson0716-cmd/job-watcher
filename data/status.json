@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-14T07:50:22Z",
+  "run_time": "2026-12-15T01:33:14Z",
   "first_run_date": "2026-11-03",
-  "days_with_success": 42,
-  "open": 4820,
-  "new_today": 7,
-  "removed_today": 11,
+  "days_with_success": 43,
+  "open": 4807,
+  "new_today": 74,
+  "removed_today": 95,
   "sources": [
     {
       "name": "Airbnb",
@@ -14,17 +14,17 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "count": 130
+      "count": 137
     },
     {
       "name": "Reddit",
       "ok": true,
-      "count": 183
+      "count": 179
     },
     {
       "name": "Instacart",
       "ok": true,
-      "count": 109
+      "count": 103
     },
     {
       "name": "Duolingo",
@@ -34,7 +34,7 @@
     {
       "name": "Lyft",
       "ok": true,
-      "count": 147
+      "count": 148
     },
     {
       "name": "Braze",
@@ -44,12 +44,12 @@
     {
       "name": "Sprout Social",
       "ok": true,
-      "count": 26
+      "count": 27
     },
     {
       "name": "Squarespace",
       "ok": true,
-      "count": 22
+      "count": 24
     },
     {
       "name": "Peloton",
@@ -59,32 +59,32 @@
     {
       "name": "Twilio",
       "ok": true,
-      "count": 111
+      "count": 103
     },
     {
       "name": "Datadog",
       "ok": true,
-      "count": 405
+      "count": 400
     },
     {
       "name": "Asana",
       "ok": true,
-      "count": 118
+      "count": 117
     },
     {
       "name": "Figma",
       "ok": true,
-      "count": 147
+      "count": 152
     },
     {
       "name": "Discord",
       "ok": true,
-      "count": 28
+      "count": 27
     },
     {
       "name": "Stripe",
       "ok": true,
-      "count": 730
+      "count": 734
     },
     {
       "name": "Spotify",
@@ -104,17 +104,17 @@
     {
       "name": "Ramp",
       "ok": true,
-      "count": 185
+      "count": 187
     },
     {
       "name": "OpenAI",
       "ok": true,
-      "count": 903
+      "count": 901
     },
     {
       "name": "Snowflake",
       "ok": true,
-      "count": 410
+      "count": 402
     }
   ]
 }
