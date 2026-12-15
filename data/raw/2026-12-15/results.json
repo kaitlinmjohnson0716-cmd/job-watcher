@@ -2,12 +2,12 @@
   {
     "name": "Airbnb",
     "ok": true,
-    "count": 178
+    "count": 176
   },
   {
     "name": "Pinterest",
     "ok": true,
-    "count": 137
+    "count": 139
   },
   {
     "name": "Reddit",
@@ -32,12 +32,12 @@
   {
     "name": "Braze",
     "ok": true,
-    "count": 397
+    "count": 398
   },
   {
     "name": "Sprout Social",
     "ok": true,
-    "count": 27
+    "count": 26
   },
   {
     "name": "Squarespace",
@@ -77,7 +77,7 @@
   {
     "name": "Stripe",
     "ok": true,
-    "count": 734
+    "count": 736
   },
   {
     "name": "Spotify",
@@ -87,7 +87,7 @@
   {
     "name": "Palantir",
     "ok": true,
-    "count": 309
+    "count": 310
   },
   {
     "name": "Notion",
@@ -102,7 +102,7 @@
   {
     "name": "OpenAI",
     "ok": true,
-    "count": 901
+    "count": 907
   },
   {
     "name": "Snowflake",
