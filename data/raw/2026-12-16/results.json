@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Airbnb",
+    "ok": true,
+    "count": 172
+  },
+  {
+    "name": "Pinterest",
+    "ok": true,
+    "count": 138
+  },
+  {
+    "name": "Reddit",
+    "ok": true,
+    "count": 183
+  },
+  {
+    "name": "Instacart",
+    "ok": true,
+    "count": 107
+  },
+  {
+    "name": "Duolingo",
+    "ok": true,
+    "count": 60
+  },
+  {
+    "name": "Lyft",
+    "ok": true,
+    "count": 147
+  },
+  {
+    "name": "Braze",
+    "ok": true,
+    "count": 403
+  },
+  {
+    "name": "Sprout Social",
+    "ok": true,
+    "count": 25
+  },
+  {
+    "name": "Squarespace",
+    "ok": true,
+    "count": 24
+  },
+  {
+    "name": "Peloton",
+    "ok": true,
+    "count": 50
+  },
+  {
+    "name": "Twilio",
+    "ok": true,
+    "count": 102
+  },
+  {
+    "name": "Datadog",
+    "ok": true,
+    "count": 403
+  },
+  {
+    "name": "Asana",
+    "ok": true,
+    "count": 120
+  },
+  {
+    "name": "Figma",
+    "ok": true,
+    "count": 153
+  },
+  {
+    "name": "Discord",
+    "ok": true,
+    "count": 26
+  },
+  {
+    "name": "Stripe",
+    "ok": true,
+    "count": 735
+  },
+  {
+    "name": "Spotify",
+    "ok": true,
+    "count": 0
+  },
+  {
+    "name": "Palantir",
+    "ok": true,
+    "count": 311
+  },
+  {
+    "name": "Notion",
+    "ok": true,
+    "count": 169
+  },
+  {
+    "name": "Ramp",
+    "ok": true,
+    "count": 185
+  },
+  {
+    "name": "OpenAI",
+    "ok": true,
+    "count": 902
+  },
+  {
+    "name": "Snowflake",
+    "ok": true,
+    "count": 406
+  }
+]
