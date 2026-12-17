@@ -1,20 +1,20 @@
 {
-  "run_time": "2026-12-16T17:11:24Z",
+  "run_time": "2026-12-17T00:02:04Z",
   "first_run_date": "2026-11-03",
-  "days_with_success": 44,
-  "open": 4818,
-  "new_today": 97,
-  "removed_today": 109,
+  "days_with_success": 45,
+  "open": 4809,
+  "new_today": 30,
+  "removed_today": 44,
   "sources": [
     {
       "name": "Airbnb",
       "ok": true,
-      "count": 173
+      "count": 175
     },
     {
       "name": "Pinterest",
       "ok": true,
-      "count": 135
+      "count": 132
     },
     {
       "name": "Reddit",
@@ -24,7 +24,7 @@
     {
       "name": "Instacart",
       "ok": true,
-      "count": 102
+      "count": 101
     },
     {
       "name": "Duolingo",
@@ -34,12 +34,12 @@
     {
       "name": "Lyft",
       "ok": true,
-      "count": 147
+      "count": 145
     },
     {
       "name": "Braze",
       "ok": true,
-      "count": 402
+      "count": 400
     },
     {
       "name": "Sprout Social",
@@ -54,17 +54,17 @@
     {
       "name": "Peloton",
       "ok": true,
-      "count": 50
+      "count": 48
     },
     {
       "name": "Twilio",
       "ok": true,
-      "count": 103
+      "count": 104
     },
     {
       "name": "Datadog",
       "ok": true,
-      "count": 404
+      "count": 400
     },
     {
       "name": "Asana",
@@ -74,17 +74,17 @@
     {
       "name": "Figma",
       "ok": true,
-      "count": 153
+      "count": 154
     },
     {
       "name": "Discord",
       "ok": true,
-      "count": 26
+      "count": 25
     },
     {
       "name": "Stripe",
       "ok": true,
-      "count": 739
+      "count": 737
     },
     {
       "name": "Spotify",
@@ -94,27 +94,27 @@
     {
       "name": "Palantir",
       "ok": true,
-      "count": 309
+      "count": 312
     },
     {
       "name": "Notion",
       "ok": true,
-      "count": 169
+      "count": 170
     },
     {
       "name": "Ramp",
       "ok": true,
-      "count": 183
+      "count": 186
     },
     {
       "name": "OpenAI",
       "ok": true,
-      "count": 909
+      "count": 905
     },
     {
       "name": "Snowflake",
       "ok": true,
-      "count": 406
+      "count": 407
     }
   ]
 }
