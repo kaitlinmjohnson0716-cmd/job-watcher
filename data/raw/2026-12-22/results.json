@@ -2,22 +2,22 @@
   {
     "name": "Airbnb",
     "ok": true,
-    "count": 194
+    "count": 196
   },
   {
     "name": "Pinterest",
     "ok": true,
-    "count": 127
+    "count": 121
   },
   {
     "name": "Reddit",
     "ok": true,
-    "count": 174
+    "count": 170
   },
   {
     "name": "Instacart",
     "ok": true,
-    "count": 72
+    "count": 65
   },
   {
     "name": "Duolingo",
@@ -27,17 +27,17 @@
   {
     "name": "Lyft",
     "ok": true,
-    "count": 153
+    "count": 158
   },
   {
     "name": "Braze",
     "ok": true,
-    "count": 378
+    "count": 389
   },
   {
     "name": "Sprout Social",
     "ok": true,
-    "count": 22
+    "count": 21
   },
   {
     "name": "Squarespace",
@@ -57,7 +57,7 @@
   {
     "name": "Datadog",
     "ok": true,
-    "count": 395
+    "count": 392
   },
   {
     "name": "Asana",
@@ -77,7 +77,7 @@
   {
     "name": "Stripe",
     "ok": true,
-    "count": 732
+    "count": 729
   },
   {
     "name": "Spotify",
@@ -97,7 +97,7 @@
   {
     "name": "Ramp",
     "ok": true,
-    "count": 181
+    "count": 180
   },
   {
     "name": "OpenAI",
@@ -107,6 +107,6 @@
   {
     "name": "Snowflake",
     "ok": true,
-    "count": 397
+    "count": 401
   }
 ]
