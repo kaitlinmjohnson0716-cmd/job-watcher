@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-23T13:43:16Z",
+  "run_time": "2026-12-23T22:54:08Z",
   "first_run_date": "2026-11-03",
   "days_with_success": 51,
-  "open": 4738,
-  "new_today": 19,
-  "removed_today": 27,
+  "open": 4736,
+  "new_today": 56,
+  "removed_today": 71,
   "sources": [
     {
       "name": "Airbnb",
@@ -14,7 +14,7 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "count": 124
+      "count": 130
     },
     {
       "name": "Reddit",
@@ -24,7 +24,7 @@
     {
       "name": "Instacart",
       "ok": true,
-      "count": 65
+      "count": 67
     },
     {
       "name": "Duolingo",
@@ -34,12 +34,12 @@
     {
       "name": "Lyft",
       "ok": true,
-      "count": 154
+      "count": 155
     },
     {
       "name": "Braze",
       "ok": true,
-      "count": 388
+      "count": 389
     },
     {
       "name": "Sprout Social",
@@ -49,12 +49,12 @@
     {
       "name": "Squarespace",
       "ok": true,
-      "count": 27
+      "count": 28
     },
     {
       "name": "Peloton",
       "ok": true,
-      "count": 54
+      "count": 56
     },
     {
       "name": "Twilio",
@@ -64,12 +64,12 @@
     {
       "name": "Datadog",
       "ok": true,
-      "count": 387
+      "count": 379
     },
     {
       "name": "Asana",
       "ok": true,
-      "count": 113
+      "count": 115
     },
     {
       "name": "Figma",
@@ -84,7 +84,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "count": 727
+      "count": 726
     },
     {
       "name": "Spotify",
@@ -104,17 +104,17 @@
     {
       "name": "Ramp",
       "ok": true,
-      "count": 180
+      "count": 178
     },
     {
       "name": "OpenAI",
       "ok": true,
-      "count": 890
+      "count": 885
     },
     {
       "name": "Snowflake",
       "ok": true,
-      "count": 401
+      "count": 400
     }
   ]
 }
