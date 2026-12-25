@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-25T13:41:26Z",
+  "run_time": "2026-12-25T22:50:42Z",
   "first_run_date": "2026-11-03",
   "days_with_success": 53,
-  "open": 4726,
+  "open": 4724,
   "new_today": 1,
-  "removed_today": 5,
+  "removed_today": 7,
   "sources": [
     {
       "name": "Airbnb",
@@ -14,7 +14,7 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "count": 137
+      "count": 136
     },
     {
       "name": "Reddit",
@@ -39,7 +39,7 @@
     {
       "name": "Braze",
       "ok": true,
-      "count": 387
+      "count": 386
     },
     {
       "name": "Sprout Social",
