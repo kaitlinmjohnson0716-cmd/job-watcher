@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T21:46:29Z",
+  "run_time": "2026-12-27T13:10:40Z",
   "first_run_date": "2026-11-03",
-  "days_with_success": 54,
+  "days_with_success": 55,
   "open": 4722,
   "new_today": 0,
-  "removed_today": 2,
+  "removed_today": 0,
   "sources": [
     {
       "name": "Airbnb",
