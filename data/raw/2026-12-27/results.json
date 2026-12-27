@@ -27,7 +27,7 @@
   {
     "name": "Lyft",
     "ok": true,
-    "count": 154
+    "count": 153
   },
   {
     "name": "Braze",
@@ -77,7 +77,7 @@
   {
     "name": "Stripe",
     "ok": true,
-    "count": 721
+    "count": 722
   },
   {
     "name": "Spotify",
@@ -102,7 +102,7 @@
   {
     "name": "OpenAI",
     "ok": true,
-    "count": 878
+    "count": 877
   },
   {
     "name": "Snowflake",

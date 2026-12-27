@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-27T13:10:40Z",
+  "run_time": "2026-12-27T22:13:58Z",
   "first_run_date": "2026-11-03",
   "days_with_success": 55,
-  "open": 4722,
+  "open": 4721,
   "new_today": 0,
-  "removed_today": 0,
+  "removed_today": 2,
   "sources": [
     {
       "name": "Airbnb",
@@ -34,7 +34,7 @@
     {
       "name": "Lyft",
       "ok": true,
-      "count": 154
+      "count": 153
     },
     {
       "name": "Braze",
@@ -84,7 +84,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "count": 721
+      "count": 722
     },
     {
       "name": "Spotify",
@@ -109,7 +109,7 @@
     {
       "name": "OpenAI",
       "ok": true,
-      "count": 878
+      "count": 877
     },
     {
       "name": "Snowflake",
