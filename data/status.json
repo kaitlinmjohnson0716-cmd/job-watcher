@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-27T22:13:58Z",
+  "run_time": "2026-12-28T16:31:48Z",
   "first_run_date": "2026-11-03",
-  "days_with_success": 55,
-  "open": 4721,
-  "new_today": 0,
-  "removed_today": 2,
+  "days_with_success": 56,
+  "open": 4715,
+  "new_today": 5,
+  "removed_today": 12,
   "sources": [
     {
       "name": "Airbnb",
@@ -19,12 +19,12 @@
     {
       "name": "Reddit",
       "ok": true,
-      "count": 170
+      "count": 171
     },
     {
       "name": "Instacart",
       "ok": true,
-      "count": 67
+      "count": 69
     },
     {
       "name": "Duolingo",
@@ -34,12 +34,12 @@
     {
       "name": "Lyft",
       "ok": true,
-      "count": 153
+      "count": 151
     },
     {
       "name": "Braze",
       "ok": true,
-      "count": 386
+      "count": 385
     },
     {
       "name": "Sprout Social",
@@ -84,7 +84,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "count": 722
+      "count": 721
     },
     {
       "name": "Spotify",
@@ -114,7 +114,7 @@
     {
       "name": "Snowflake",
       "ok": true,
-      "count": 398
+      "count": 393
     }
   ]
 }
