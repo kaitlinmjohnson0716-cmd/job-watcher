@@ -37,7 +37,7 @@
   {
     "name": "Sprout Social",
     "ok": true,
-    "count": 21
+    "count": 23
   },
   {
     "name": "Squarespace",
@@ -57,7 +57,7 @@
   {
     "name": "Datadog",
     "ok": true,
-    "count": 374
+    "count": 376
   },
   {
     "name": "Asana",
@@ -77,7 +77,7 @@
   {
     "name": "Stripe",
     "ok": true,
-    "count": 720
+    "count": 719
   },
   {
     "name": "Spotify",
@@ -107,6 +107,6 @@
   {
     "name": "Snowflake",
     "ok": true,
-    "count": 391
+    "count": 393
   }
 ]
