@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-30T23:36:32Z",
+  "run_time": "2026-12-31T14:27:53Z",
   "first_run_date": "2026-11-03",
-  "days_with_success": 58,
-  "open": 4695,
-  "new_today": 14,
-  "removed_today": 21,
+  "days_with_success": 59,
+  "open": 4690,
+  "new_today": 0,
+  "removed_today": 5,
   "sources": [
     {
       "name": "Airbnb",
@@ -34,7 +34,7 @@
     {
       "name": "Lyft",
       "ok": true,
-      "count": 156
+      "count": 155
     },
     {
       "name": "Braze",
@@ -44,7 +44,7 @@
     {
       "name": "Sprout Social",
       "ok": true,
-      "count": 21
+      "count": 20
     },
     {
       "name": "Squarespace",
@@ -69,7 +69,7 @@
     {
       "name": "Asana",
       "ok": true,
-      "count": 117
+      "count": 116
     },
     {
       "name": "Figma",
@@ -84,7 +84,7 @@
     {
       "name": "Stripe",
       "ok": true,
-      "count": 718
+      "count": 717
     },
     {
       "name": "Spotify",
@@ -104,7 +104,7 @@
     {
       "name": "Ramp",
       "ok": true,
-      "count": 176
+      "count": 175
     },
     {
       "name": "OpenAI",
