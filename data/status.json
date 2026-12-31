@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-31T14:27:53Z",
+  "run_time": "2026-12-31T23:33:27Z",
   "first_run_date": "2026-11-03",
   "days_with_success": 59,
   "open": 4690,
-  "new_today": 0,
-  "removed_today": 5,
+  "new_today": 1,
+  "removed_today": 6,
   "sources": [
     {
       "name": "Airbnb",
@@ -49,12 +49,12 @@
     {
       "name": "Squarespace",
       "ok": true,
-      "count": 28
+      "count": 27
     },
     {
       "name": "Peloton",
       "ok": true,
-      "count": 55
+      "count": 56
     },
     {
       "name": "Twilio",
