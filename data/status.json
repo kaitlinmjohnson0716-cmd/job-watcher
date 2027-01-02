@@ -1,8 +1,8 @@
 {
-  "run_time": "2027-01-01T23:34:03Z",
+  "run_time": "2027-01-02T13:38:08Z",
   "first_run_date": "2026-11-03",
-  "days_with_success": 60,
-  "open": 4690,
+  "days_with_success": 61,
+  "open": 4694,
   "new_today": 1,
   "removed_today": 1,
   "sources": [
@@ -14,7 +14,7 @@
     {
       "name": "Pinterest",
       "ok": true,
-      "count": 136
+      "count": 135
     },
     {
       "name": "Reddit",
@@ -64,7 +64,7 @@
     {
       "name": "Datadog",
       "ok": true,
-      "count": 373
+      "count": 378
     },
     {
       "name": "Asana",
